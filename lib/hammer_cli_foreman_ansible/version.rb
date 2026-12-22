@@ -2,6 +2,6 @@
 
 module HammerCLIForemanAnsible
   def self.version
-    @version ||= Gem::Version.new '0.8.5'
+    @version ||= Gem::Version.new '1.0.0'
   end
 end
